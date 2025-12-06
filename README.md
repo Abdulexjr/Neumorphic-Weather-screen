@@ -14,5 +14,6 @@ There is been a buzz about what design trend will take over in 2020 and very rec
 
 
 # Do you think the Neumorphism will be the next big thing in design trends?
+ok good
 
 
